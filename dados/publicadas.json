@@ -322,6 +322,18 @@
       "credito_imagem": "Imagem ilustrativa gerada por IA",
       "url_imagem_fonte": "",
       "publicado_em": "2026-12-16T05:16:52"
+    },
+    {
+      "id": "63ecf6a4d4f9",
+      "titulo": "PEDRO CANÁRIO ESTÁ ENTRE AS CIDADES SOB ALERTA DE BAIXA UMIDADE DO AR",
+      "texto": "Moradores de Pedro Canário e região devem redobrar os cuidados com o calor e o tempo seco nesta terça-feira (29). O Instituto Nacional de Meteorologia (INMET) emitiu alerta de perigo potencial para baixa umidade do ar. A umidade relativa pode variar entre 20% e 30% nas áreas abrangidas pelo aviso. A recomendação é beber água regularmente, evitar atividades físicas intensas nos horários mais quentes e reduzir a exposição direta ao sol. O PCanário Notícias seguirá acompanhando as atualizações meteorológicas.",
+      "categoria": "CIDADE",
+      "fonte": "Instituto Nacional de Meteorologia (INMET)",
+      "url_fonte": "https://www.gov.br/inmet/pt-br",
+      "imagem": "imagens/noticias/63ecf6a4d4f9.jpg",
+      "credito_imagem": "Foto: PCanário Notícias",
+      "url_imagem_fonte": "",
+      "publicado_em": "2026-12-29T09:32:58"
     }
   ]
 }
